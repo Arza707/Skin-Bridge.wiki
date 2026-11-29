@@ -1,5 +1,3 @@
-# SkinBridge Wiki
-
 SkinBridge bridges player skins and capes from different launcher and account providers so that SkinBridge users on a supported server can see one another's selected textures.
 
 ## Pages
