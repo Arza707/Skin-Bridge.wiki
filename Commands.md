@@ -1,5 +1,3 @@
-# Commands
-
 SkinBridge commands are entered in Minecraft chat. Use `/skinbridge help` (or just `/skinbridge`) for the in-game summary.
 
 Texture selections are sent to the server, so join a server that supports SkinBridge before changing your skin or cape. The settings screen can also be opened with `/skinbridge gui`.
