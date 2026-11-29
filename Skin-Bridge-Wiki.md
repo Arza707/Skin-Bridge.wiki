@@ -1,4 +1,4 @@
-SkinBridge bridges player skins and capes from different launcher and account providers so that SkinBridge users on a supported server can see one another's selected textures.
+SkinBridge bridges player skins and capes from different launcher and account providers, allowing SkinBridge users on supported servers to see each other’s selected textures.
 
 ## Pages
 
